@@ -31,7 +31,7 @@ A backend application built using FastAPI, SQLite, SQLAlchemy, and Ollama. It pr
 ## Project Structure
 
 ```text
-local-ai-crud-api/
+local-ai-api/
 ├── main.py
 ├── database.py
 ├── models.py
@@ -48,7 +48,7 @@ local-ai-crud-api/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clonehttps://github.com/Johndoe-overflow/local-ai-api.git
 cd local-ai-crud-api
 ```
 
